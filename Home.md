@@ -25,7 +25,7 @@ The demand for **text-to-video** tools has shifted. Professionals now require **
 
 ## 🛠 Features for Professional Filmmakers
 * **No-Watermark AI Video:** Generate clean footage for marketing and cinema.
-* **Cinematic 4K Output:** Optimized for high-fidelity displays.
+* **Cinematic Output:** Optimized for high-fidelity displays.
 * **Zero Latency:** Priority GPU clusters for instant rendering.
 * **Best Sora Alternative 2026:** Voted for consistency and user-friendly interface.
 
