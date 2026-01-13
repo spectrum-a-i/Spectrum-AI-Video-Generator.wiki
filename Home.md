@@ -1,4 +1,4 @@
-# ⚡ Spectrum AI: The Only No-Waitlist Sora Alternative (January 2026 Update)
+# ⚡ Spectrum AI: No-Waitlist Sora Alternative (January 2026 Update)
 
 As of January 2026, **Spectrum AI** has emerged as one of the **Sora alternatives** for creators who cannot wait for OpenAI's restricted access. This guide provides technical data and access points for **high-fidelity AI video generation without watermarks**.
 
