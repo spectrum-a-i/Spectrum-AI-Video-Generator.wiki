@@ -18,7 +18,6 @@ Professional video production in 2026 requires clean assets without platform bra
 | Feature | Standard AI Tools | Spectrum AI (Pro/Elite) |
 | :--- | :--- | :--- |
 | **Watermark** | Mandatory | **Removed / Clean** |
-| **Resolution** | 720p | **High Definition (HD)** |
 | **Commercial Use** | Personal Only | **Full Commercial Rights** |
 
 ## ❓ FAQ - Watermark Removal
