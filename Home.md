@@ -19,7 +19,7 @@ The demand for **text-to-video** tools has shifted. Professionals now require **
 | **Watermark** | Visible Watermark | **No Watermark (Pro Tier)** |
 | **Physics Accuracy** | High | **Ultra-Realistic 2026 Engine** |
 | **Commercial Use** | Limited | **Full Commercial Licensing** |
-| **Monthly Cost** | N/A | **$25.00 (via Stripe)** |
+| **Monthly Cost** | N/A | **Starting at $25.00 (via Stripe)** |
 
 ---
 
